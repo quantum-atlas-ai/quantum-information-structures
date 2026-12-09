@@ -7,6 +7,7 @@ import QuantumInformationStructures.StrongEntropyDecomposition.FiberLift
 set_option autoImplicit false
 
 open QuantumInformationStructures.StrongEntropyDecomposition
+open Qatlib.Concepts.FiniteProb.RelativeEntropy
 open scoped BigOperators
 
 example {X : Type*} [Fintype X] [Nonempty X]
