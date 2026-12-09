@@ -33,6 +33,8 @@ Changes:
 - StrongEntropyDecomposition.{CommutingFinite,FiberLift} now import
   Qatlib.Concepts.FiniteProb.RelativeEntropy.{FiniteConditionalEnergy,
   FiniteRelativeEntropyChain} and open that public namespace.
+  StrongEntropyFiberLiftRegression also opens this namespace for its direct
+  uses; its statements and proof terms are unchanged.
 - The QEC modules retain their legacy QecReproduction.* declaration namespace.
   Qatlib.Concepts.RealMeasurement.* is a different API, not an FQN-identical
   duplicate; no declaration was dropped by approximate name matching.
