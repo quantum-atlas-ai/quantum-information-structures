@@ -1,0 +1,57 @@
+QuantumInformationStructures
+Copyright 2026 Qatlib Contributors.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Lean sources in this repository were exported as a clean snapshot from a
+private repository of the QuantumAtlas open-question research line. The export
+changed module paths and namespace prefixes and removed internal tracking
+references from comments. Except for the explicit public-dependency adaptations
+below, the proofs are unchanged.
+
+Source: commit 7aeb1ee7ccc7ee29cdfcfffbfe1871356a847a65 of the QuantumAtlas
+open-question research repository. This integration snapshot contains the two
+preceding extraction commits fac7c91c4650bf362bba9b793160412dca5417b5 and
+3363216c5b3cdf7146f50379b4a720d372d32455.
+
+Scope: 197 library modules and 16 unique strict consumers. Eleven consumers
+belong only to this research line; five shared consumers were split by research
+line. The recursive review also added three nested QecReproduction generated
+consumers (Check, DecoderTables and GeneratedFromCertificates) and the
+AmeFourSixLevelsConsumer that imports only the public Pandya dependency.
+
+Changes:
+- QatlibOpenQuestions.OpenQuestions became QuantumInformationStructures;
+  QatlibOpenQuestionsTests became QuantumInformationStructuresTests. The
+  Concepts.QecReproduction and Foundations.QecReproduction paths moved below
+  QuantumInformationStructures by the same rule. Other declaration namespaces
+  were renamed only when they started with a replaced prefix.
+- The four AmeFourSixLevels compatibility modules now re-export
+  Qatlib.Papers.PandyaAME26.{Data,State,Officers,Exact} instead of the source
+  repository's Papers.PandyaAME26 copies. AmeFourSixLevelsConsumer imports and
+  opens that public namespace and uses its actual FQNs in the axiom audit.
+- StrongEntropyDecomposition.{CommutingFinite,FiberLift} now import
+  Qatlib.Concepts.FiniteProb.RelativeEntropy.{FiniteConditionalEnergy,
+  FiniteRelativeEntropyChain} and open that public namespace.
+- The QEC modules retain their legacy QecReproduction.* declaration namespace.
+  Qatlib.Concepts.RealMeasurement.* is a different API, not an FQN-identical
+  duplicate; no declaration was dropped by approximate name matching.
+- Research-tracking lines (oq_implements or oq_supports) were removed from 39
+  module docstrings. Internal workspace references in seven files were reworded
+  neutrally without changing code.
+- Five shared strict consumers keep only this line's examples. The retained
+  statements are unchanged. The NPT example uses the actual public FQN
+  Qatlib.Papers.ErikssonNPT26.lemma1_werner_trace_and_spectrum; the source
+  repository's namespace NptBoundEntCert is not the public namespace.
+- QuantumInformationStructures.lean,
+  verification/QuantumInformationStructuresTests.lean and
+  verification/QuantumInformationStructuresTests/AxiomAudit.lean are new
+  aggregate/audit files.
+
+The dependency Qatlib is pinned at 724710d0eb110c0f5c28c9e1efa3a9e8f2c251d7.
+The transformed sources have 96 Qatlib modules in their transitive import
+closure. Eighty-nine are byte-identical to their state at
+70cd56c9acc34b252bae8bc44fa8ed7329d655c2, the source repository's lock. The
+other seven are the public Papers and RelativeEntropy modules listed above;
+they have no counterpart at the old lock. The two Qatlib revisions pin the same
+versions of every other dependency.
