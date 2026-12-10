@@ -52,6 +52,25 @@ QEC 声明保留 `QecReproduction.*` 命名空间。公开 Qatlib 的 `Qatlib.Co
 
 自适应 no-help 结论是固定 horizon 下的 accept-event 层等式：每个自适应规则的接受概率等于其诱导非自适应接受规则的接受概率。模型仍按完整 horizon 的联合律计算接受概率，因此不分析提前停止带来的样本节省、随机种子规则或自适应选择下一数据流的调度。
 
+## 第二批快照新增的单元
+
+以下十二个单元来自 2026-12-10 的第二个快照，只说明各模块定义的对象与不声称的结论；定理的完整类型以 Lean 声明为准。
+
+- `AreaLawTensorInterfaces`（2 个模块）：`AreaLawTensorInterfacesModel` 固定开边界 `L×L` 方格、有界算符范数的格点与近邻哈密顿量项、带全系统能隙的唯一基态以及 PEPS 数据等接口词汇；`AreaLawTensorInterfaces` 给出格点内积与范数的线性代数等结构性准备。文件明确不声明完整的 PEPS 存在性定理。
+- `JointControlRobustnessComplexity`（4 个模块）：`Gap` 是四顶点星形与路径上的形式核心，`Reduction` 固定两个承诺归约方向的接口，`Diagonals` 给出两组四顶点输入的整数对角实现，`Certificate` 给出二进见证与有限精度误差账本。
+- `MagicDistill`（1 个模块）：`DraftContractCounterexamples` 收录三正交码合同的反例。
+- `NoisyPauliTesting`（1 个模块）：`n = 1` 的噪声固定 Bell 基 Pauli 判别得分与两处精确单轮取值。文件不形式化 Eq.-(159) 的概率桥、一般 `n` 的子集展开、有限风险和、任意 POVM 等结论。
+- `PovmMixednessCertification`（1 个模块）：零假设 `I/4` 与两个备选态之间的单份似然 gap 整数不等式。
+- `QFIAttainability`（1 个模块）：一维核交换补全准则的代数核心、第一份局部证书的 SLD 与 QFI 有理方程，以及 Hadamard POVM 与估计量之间的代数恒等式。文件不形式化矩阵半正定性、任意有限辅助扩张或一般结构准则，因此不声称完整解答原问题。
+- `VirtualChannelProgramming`（1 个模块）：两份经典关联 Bell 程序的一个显式有限份族的证书。文件不声称一般的相关记忆改进，也不重新证明乘积 Choi 开销。
+- `WernerThreeCopyReconstruction`（2 个模块）：`Basic` 固定 Werner 参数化，给出翻转算子、部分转置与 NPT 阈值等结论以及三份二次型的若干不等式；`Round6Certificates` 给出两体与三体的条件证书，其中秩二三体端点不等式仍是假设，不证明 qutrit 全域重构或单独的 37/80 一界任务。
+- `Foundations/Matrix`（1 个模块）：`OneDimKernel` 给出 `r ⊕ Unit` 上两个对称矩阵交换的充要条件。
+- `Papers/PandyaAME26`（4 个模块）：Pandya 实 AME(4,6) 态的数据、态、军官与 ℤ[√2] 上的精确收缩。
+- `Papers/WernerCurve26`（1 个模块）：Werner 曲线两份与三份亏损界的标量端点归约，全部标量不等式作为假设。
+- `Papers/ErikssonNPTCert26`（1 个模块）：NPT 束缚纠缠证书的整数与自然数标量引理；复矩阵与 LOCC 陈述不在其中。
+
+`Foundations/Matrix` 与三个 `Papers` 单元的声明短名与公开库的对应模块重合，本快照照原样保留，未去重。
+
 ## 严格消费者与公理
 
-共有 16 个唯一严格消费者文件：11 个本线专属，5 个从跨线文件按主题拆分，保留语句不因拆分改变。递归复核补入嵌套的 `QecReproduction/Check`、`DecoderTables`、`GeneratedFromCertificates`，以及只导入公开 Pandya 依赖的 `AmeFourSixLevelsConsumer`。Tests 聚合另有 1 个编译期公理审计，总计 17 条 import。公理白名单只有 `propext`、`Classical.choice`、`Quot.sound`。
+共有 23 个唯一严格消费者文件，其中 7 个由第二批快照新增。第一批的 16 个中：11 个本线专属，5 个从跨线文件按主题拆分，保留语句不因拆分改变。递归复核补入嵌套的 `QecReproduction/Check`、`DecoderTables`、`GeneratedFromCertificates`，以及只导入公开 Pandya 依赖的 `AmeFourSixLevelsConsumer`。Tests 聚合另有 1 个编译期公理审计，总计 17 条 import。公理白名单只有 `propext`、`Classical.choice`、`Quot.sound`。

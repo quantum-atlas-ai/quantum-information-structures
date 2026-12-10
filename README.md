@@ -9,7 +9,7 @@
 
 ## 内容
 
-197 个库模块、16 个唯一严格消费者文件，按十个研究主题组织：
+217 个库模块、23 个唯一严格消费者文件，按二十二个研究主题组织。前十行为第一批快照，后十二行为 2026-12-10 增量的单元：
 
 | 主题 | 模块 | 内容 |
 | --- | ---: | --- |
@@ -23,8 +23,20 @@
 | `StrongEntropyDecomposition` | 20 | 条件熵比较、经典 fiber lift、集中不等式、矩阵对数反例与一般状态桥 |
 | `TolerantHypergraphCertification` | 27 | 容错超图认证的 disjoint/mixed 有限协议、散度界、物理矩阵与自适应决策 |
 | `FidelityTestingAdaptivity` | 5 | 单份、多份、耦合与自适应保真度检验模型及经典 gap 界 |
+| `AreaLawTensorInterfaces` | 2 | 面积律 PEPS 存在性问题的接口词汇与结构性准备工作；不声明完整的 PEPS 存在性定理 |
+| `JointControlRobustnessComplexity` | 4 | 四顶点星形与路径上的形式核心、两个承诺归约方向的接口、整数对角实现与二进见证 |
+| `MagicDistill` | 1 | 三正交码合同的反例 |
+| `NoisyPauliTesting` | 1 | 单量子比特噪声固定 Bell 基 Pauli 判别的得分与两处精确单轮取值 |
+| `PovmMixednessCertification` | 1 | 乘积 POVM 与联合测量之间单份似然 gap 的整数不等式 |
+| `QFIAttainability` | 1 | 一维核交换补全准则的代数核心与一份局部证书的 SLD／QFI 有理方程；不形式化半正定性 |
+| `VirtualChannelProgramming` | 1 | 两份经典关联 Bell 程序的一个显式有限份族；不声称一般性改进 |
+| `WernerThreeCopyReconstruction` | 2 | Werner 状态模型、三份二次型的条件证书与两体／三体尖锐界的端点归约 |
+| `Foundations/Matrix` | 1 | 带标量边角的对称矩阵的交换条件 |
+| `Papers/PandyaAME26` | 4 | Pandya 实 AME(4,6) 态的数据、态、军官与 ℤ[√2] 上的精确收缩 |
+| `Papers/WernerCurve26` | 1 | Werner 曲线两份与三份亏损界的标量端点归约，标量不等式作为假设 |
+| `Papers/ErikssonNPTCert26` | 1 | NPT 束缚纠缠证书的整数与自然数标量引理 |
 
-各主题的实际前提与未覆盖边界见 [docs/formalization.md](docs/formalization.md)。`verification/QuantumInformationStructuresTests/` 中 11 个是本线专属消费者，5 个由跨线消费者拆分而来。递归复核补入嵌套的 QEC `Check`、`DecoderTables`、`GeneratedFromCertificates`，以及只导入公开 Pandya 依赖的 `AmeFourSixLevelsConsumer`。`AxiomAudit.lean` 在编译期审计库中全部定理的公理闭包，只允许 `propext`、`Classical.choice`、`Quot.sound`。
+各主题的实际前提与未覆盖边界见 [docs/formalization.md](docs/formalization.md)。`verification/QuantumInformationStructuresTests/` 中 第一批的 16 个中，11 个是本线专属消费者，5 个由跨线消费者拆分而来；第二批新增 7 个，其中 6 个专属，1 个由与通用算法线共享的文件拆分而来。递归复核补入嵌套的 QEC `Check`、`DecoderTables`、`GeneratedFromCertificates`，以及只导入公开 Pandya 依赖的 `AmeFourSixLevelsConsumer`。`AxiomAudit.lean` 在编译期审计库中全部定理的公理闭包，只允许 `propext`、`Classical.choice`、`Quot.sound`。
 
 ## 构建
 
@@ -39,4 +51,4 @@ lake build           # 构建库与全部严格消费者（含公理审计）
 
 ## 维护方式
 
-本仓是按主线冻结的快照，来源提交与逐处改动记录在 `NOTICE`。QEC 的 `QecReproduction.*` 声明命名空间予以保留；公开库的 `Qatlib.Concepts.RealMeasurement.*` 不是同名副本，未据此删除任何 QEC 声明。四个 Pandya 兼容模块及其严格消费者、两个 RelativeEntropy 模块和一个 NPT 消费者改用公开 Qatlib 接口。后续研究增量与公开库回填应分别核对实际 FQN 和严格消费者，而不是按短名近似去重。
+本仓是按主线冻结的快照，来源提交与逐处改动记录在 `NOTICE`。QEC 的 `QecReproduction.*` 声明命名空间予以保留；公开库的 `Qatlib.Concepts.RealMeasurement.*` 不是同名副本，未据此删除任何 QEC 声明。四个 Pandya 兼容模块及其严格消费者、两个 RelativeEntropy 模块和一个 NPT 消费者改用公开 Qatlib 接口。后续研究增量与公开库回填应分别核对实际 FQN 和严格消费者，而不是按短名近似去重。2026-12-10 的增量来自同一研究仓的第二个快照，范围与改动见 `NOTICE`。
