@@ -9,7 +9,7 @@ Lean 4 formalization of the quantum information structures research line: quantu
 
 ## Contents
 
-The repository has 197 library modules and 16 unique strict consumer files in ten research topics:
+The repository has 217 library modules and 23 unique strict consumer files in 22 research topics. The first ten rows are the first snapshot; the last twelve rows are the units of the increment of 2026-12-10:
 
 | Topic | Modules | Contents |
 | --- | ---: | --- |
@@ -23,8 +23,20 @@ The repository has 197 library modules and 16 unique strict consumer files in te
 | `StrongEntropyDecomposition` | 20 | Conditional-entropy comparisons, classical fiber lifts, concentration, matrix-log counterexamples and general-state bridges |
 | `TolerantHypergraphCertification` | 27 | Disjoint/mixed finite protocols, divergence bounds, physical matrices and adaptive decisions for tolerant hypergraph certification |
 | `FidelityTestingAdaptivity` | 5 | One-copy, multi-copy, coupled and adaptive fidelity-testing models with classical gap bounds |
+| `AreaLawTensorInterfaces` | 2 | Interface vocabulary and structural groundwork for the area-law PEPS existence question; the full existence theorem is not claimed |
+| `JointControlRobustnessComplexity` | 4 | Formal core on the four-vertex star and path, interfaces of the two promise-reduction directions, integer diagonal realizations and a dyadic witness |
+| `MagicDistill` | 1 | Counterexamples to the triorthogonal-code contract |
+| `NoisyPauliTesting` | 1 | Score of one-qubit noisy fixed-Bell Pauli discrimination with two exact one-round values |
+| `PovmMixednessCertification` | 1 | Integer inequality behind the one-copy likelihood gap between product POVMs and a joint measurement |
+| `QFIAttainability` | 1 | Algebraic core of the one-dimensional-kernel commuting-completion criterion with the rational SLD/QFI equations of one local certificate; positivity is not formalized |
+| `VirtualChannelProgramming` | 1 | One explicit finite-copy family of two-copy classically correlated Bell programs; no general improvement is claimed |
+| `WernerThreeCopyReconstruction` | 2 | Werner state model, conditional certificates for the three-copy quadratic form and endpoint reductions of the two- and three-body sharp bounds |
+| `Foundations/Matrix` | 1 | Commutation of symmetric matrices with a scalar border |
+| `Papers/PandyaAME26` | 4 | Data, state, officers and exact contractions over ℤ[√2] for Pandya's real AME(4,6) state |
+| `Papers/WernerCurve26` | 1 | Scalar endpoint reductions of the two- and three-copy Werner deficit bounds, with the scalar inequalities as hypotheses |
+| `Papers/ErikssonNPTCert26` | 1 | Integer and natural-number scalar lemmas from the NPT bound-entanglement certificate |
 
-The actual hypotheses and uncovered boundaries are recorded in [docs/formalization.md](docs/formalization.md). Eleven consumers belong only to this line; five were split from shared consumers. The recursive review added the three nested generated QEC consumers (`Check`, `DecoderTables` and `GeneratedFromCertificates`) and `AmeFourSixLevelsConsumer`, which imports only the public Pandya dependency. `AxiomAudit.lean` audits every library theorem at compile time and permits only `propext`, `Classical.choice` and `Quot.sound`.
+The actual hypotheses and uncovered boundaries are recorded in [docs/formalization.md](docs/formalization.md). Of the sixteen consumers of the first snapshot, eleven belong only to this line and five were split from shared consumers; the increment adds seven, six of them specific to this line and one split from a file shared with the algorithm line. The recursive review added the three nested generated QEC consumers (`Check`, `DecoderTables` and `GeneratedFromCertificates`) and `AmeFourSixLevelsConsumer`, which imports only the public Pandya dependency. `AxiomAudit.lean` audits every library theorem at compile time and permits only `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Build
 
@@ -39,4 +51,4 @@ For a small, complete module closure, [Qatlib Lean Verification](https://lean-ls
 
 ## Maintenance
 
-This is a snapshot frozen at the source commit recorded in `NOTICE`. The QEC modules retain their legacy `QecReproduction.*` namespace: `Qatlib.Concepts.RealMeasurement.*` is a different API, not an FQN-identical duplicate. Four Pandya compatibility modules and their strict consumer, two RelativeEntropy modules and one NPT consumer use the corresponding public Qatlib interfaces. Later increments and public-library backfills must check actual FQNs and strict consumers rather than approximate short-name matches.
+This is a snapshot frozen at the source commit recorded in `NOTICE`. The QEC modules retain their legacy `QecReproduction.*` namespace: `Qatlib.Concepts.RealMeasurement.*` is a different API, not an FQN-identical duplicate. Four Pandya compatibility modules and their strict consumer, two RelativeEntropy modules and one NPT consumer use the corresponding public Qatlib interfaces. Later increments and public-library backfills must check actual FQNs and strict consumers rather than approximate short-name matches. The increment of 2026-12-10 comes from a second snapshot of the same research repository; its scope and changes are recorded in `NOTICE`.

@@ -57,3 +57,36 @@ closure. Eighty-nine are byte-identical to their state at
 other seven are the public Papers and RelativeEntropy modules listed above;
 they have no counterpart at the old lock. The two Qatlib revisions pin the same
 versions of every other dependency.
+
+## Increment of 2026-12-10
+
+Source: commit 64d8ae580f4649bacbde36f965dcc9f18db15dcf of the same research
+repository. The first snapshot described above is unchanged; this section
+records what was added from a second one.
+
+Scope: 20 library modules and 7 strict consumer files in twelve units:
+AreaLawTensorInterfaces (2), JointControlRobustnessComplexity (4), MagicDistill (1),
+NoisyPauliTesting (1), PovmMixednessCertification (1), QFIAttainability (1),
+VirtualChannelProgramming (1), WernerThreeCopyReconstruction (2), Foundations/Matrix (1),
+Papers/PandyaAME26 (4), Papers/WernerCurve26 (1) and Papers/ErikssonNPTCert26 (1).
+
+Changes:
+- The module paths moved by the same rules as the first snapshot. The
+  declaration roots Qatlib.AreaLawTensorInterfaces and
+  Qatlib.AreaLawTensorInterfacesModel became
+  QuantumInformationStructures.AreaLawTensorInterfaces and
+  QuantumInformationStructures.AreaLawTensorInterfacesModel. No other
+  declaration namespace was renamed.
+- Research-tracking lines were removed from 18 module docstrings. Comments that
+  named the question statements, internal research-draft paths, an internal
+  package pin and an internal source revision were reworded neutrally. Apart
+  from the rename, the code of the exported files equals the source.
+- ColdPursueCertificatesARegression opens
+  QuantumInformationStructures.VirtualChannelProgramming by its full name.
+- TenPursueConsolidationRegression keeps the example that uses QFIAttainability
+  and NoisyPauliTesting. Its other example uses a module of the algorithm line
+  and is published in quantum-algorithm-research.
+- Foundations/Matrix and the three Papers units state results whose declaration
+  names also occur in the corresponding public-library modules. They are kept
+  as the source has them and are not deduplicated in this increment.
+- The two root aggregate files list the new modules.
