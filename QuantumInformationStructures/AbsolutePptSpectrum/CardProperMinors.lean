@@ -7,7 +7,7 @@ public import Mathlib.Tactic.Ring
 
 /-!
 
-# Proper principal minors pass from `H₂` to the question-card block
+# Proper principal minors pass from `H₂` to the statement's second block
 
 On a nonincreasing nonnegative spectrum, nonnegativity of the three diagonal
 entries and the three `2×2` principal minors of `hildebrandSecond` implies the

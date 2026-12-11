@@ -17,7 +17,7 @@ matrices are the `n = 3` case of Hildebrand, quant-ph/0502170, equation (5):
 * `hildebrandFirst` is the block for `x₂² ≥ x₁x₃`;
 * `hildebrandSecond` is the block for `x₁x₃ ≥ x₂²`.
 
-`cardSecond` is the first matrix displayed on the question card. It keeps the
+`cardSecond` is the first matrix displayed in the question statement. It keeps the
 `(1,3)` entry of `hildebrandSecond` but replaces the lower `2×2` data
 `(2λ₆, λ₅ − λ₃)` by `(2λ₅, λ₆ − λ₃)`.
 
@@ -44,7 +44,7 @@ def hildebrandSecond (lam : Fin 9 → ℚ) : Matrix (Fin 3) (Fin 3) ℚ :=
      lam 7 - lam 0, 2 * lam 5, lam 4 - lam 2;
      lam 6 - lam 1, lam 4 - lam 2, 2 * lam 3]
 
-/-- Question-card indexing of the second block: middle diagonal `2λ₅` and
+/-- Indexing of the statement's second block: middle diagonal `2λ₅` and
 coupling `λ₆ − λ₃`. -/
 def cardSecond (lam : Fin 9 → ℚ) : Matrix (Fin 3) (Fin 3) ℚ :=
   !![2 * lam 8, lam 7 - lam 0, lam 6 - lam 1;
@@ -132,7 +132,7 @@ theorem boundary_outside_gurvits_barnum :
   rw [boundarySpectrum_sum_sq]
   norm_num
 
-/-- On the flat tail `λ₂ = ⋯ = λ₉`, both Hildebrand blocks and the card block agree. -/
+/-- On the flat tail `λ₂ = ⋯ = λ₉`, both Hildebrand blocks and the statement's second block agree. -/
 theorem blocks_agree_on_boundary :
     hildebrandFirst boundarySpectrum = hildebrandSecond boundarySpectrum ∧
       hildebrandSecond boundarySpectrum = cardSecond boundarySpectrum := by
@@ -241,7 +241,7 @@ theorem indexing_hildebrand_minor12 :
   simp [minor12, hildebrandSecond, indexingSpectrum]
   norm_num
 
-/-- Sum-of-squares identity for the card's second block at the witness. -/
+/-- Sum-of-squares identity for the statement's second block at the witness. -/
 theorem indexing_card_quad (x y z : ℚ) :
     quad3 (cardSecond indexingSpectrum) x y z =
       (1 / 12) * (x - (3 / 2) * y - (1 / 2) * z) ^ 2 +
@@ -251,7 +251,7 @@ theorem indexing_card_quad (x y z : ℚ) :
     Fin.sum_univ_three]
   ring
 
-/-- The card-indexed block is positive semidefinite on this witness, by the
+/-- The statement's second block is positive semidefinite on this witness, by the
 sum of squares above. -/
 theorem indexing_card_quad_nonneg (x y z : ℚ) :
     0 ≤ quad3 (cardSecond indexingSpectrum) x y z := by

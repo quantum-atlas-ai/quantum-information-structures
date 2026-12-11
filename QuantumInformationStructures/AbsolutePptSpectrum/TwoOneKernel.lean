@@ -10,7 +10,7 @@ public import Mathlib.Tactic.Ring
 # A boundary spectrum with kernel `(2,1,0)`
 
 The sorted spectrum `(8, 4⁷, 1)/37` lies strictly outside the Gurvits–Barnum
-ball. On it the two Hildebrand blocks and the question-card second block
+ball. On it the two Hildebrand blocks and the statement's second block
 agree. Their quadratic form is `(2/37)((x - 2y)² + 4z²)`, so the matrix is
 positive semidefinite and its kernel is spanned by `(2,1,0)`. The vector
 `(1,1,0)` is not a kernel vector.

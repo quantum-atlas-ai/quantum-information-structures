@@ -6,7 +6,7 @@ import Qatlib.Concepts.MixedFidelity.FidelityMetric.CalibratedMeasurement
 import Qatlib.Concepts.MixedFidelity.FidelityMetric.ClassicalStates
 
 /-!
-# One-copy model for two-stream fidelity testing (S4-OPEN-F10)
+# One-copy model for two-stream fidelity testing
 
 This module fixes the precise one-copy decision model for the source
 fidelity-testing problem: two unknown `d`-dimensional states

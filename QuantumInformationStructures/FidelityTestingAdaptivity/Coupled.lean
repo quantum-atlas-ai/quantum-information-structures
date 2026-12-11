@@ -4,11 +4,11 @@ import Qatlib.Concepts.MixedFidelity.FidelityMetric.ClassicalCopies
 
 
 /-!
-# Common-latent coupling model for two-stream fidelity testing (S4-OPEN-F10)
+# Common-latent coupling model for two-stream fidelity testing
 
 This module opens the **R2 common-latent coupling layer** (research draft §5.8,
 residual 10): the quantitative docking point where the two streams *share a
-latent variable*, which is exactly the structure of the card's `H₀` (both
+latent variable*, which is exactly the structure of the null hypothesis `H₀` (both
 streams are copies of one shared unknown state) and of the mixed-likelihood
 hard-family route.  It is the first block of that layer — the model, the
 surviving bounds, and the separation example that shows what the independent
@@ -752,7 +752,7 @@ Together: as `ρ → 1`, `TV = 1−ρ` while `1 − B = 1 − √((1+ρ)/2) ≈ 
 `TV/(1−B) → 4` (the numerical record, §7 round 10) — the family approaches
 indistinguishability at *quarter speed* in `1 − B` relative to TV, sitting at
 the loose edge of the lower FvdG `2(1−B) ≤ TV`.  These are the formal
-building blocks of the copy-complexity hard family the card's R2 route needs.
+building blocks of the copy-complexity hard family the mixed-likelihood route needs.
 -/
 
 /-- **The ρ-correlated pair of fair coins** (`A_ρ`, research draft §5.8 item

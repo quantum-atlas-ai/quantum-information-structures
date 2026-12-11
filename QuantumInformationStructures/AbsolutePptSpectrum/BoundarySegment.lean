@@ -17,7 +17,7 @@ semidefinite. The squared norm is `(96/5)(t - 1/16)² + 1/8`, so the segment
 meets the Gurvits–Barnum sphere `∑ λᵢ² = 1/8` only at `t = 1/16` and lies
 strictly outside it at every other parameter, including both endpoints.
 
-`λ₅ = λ₆` throughout, so the question card's second block agrees with `H₂`
+`λ₅ = λ₆` throughout, so the statement's second block agrees with `H₂`
 here. The segment does not separate the two conjunctions. It also does not
 formalize partial transposition or absolute separability.
 -/

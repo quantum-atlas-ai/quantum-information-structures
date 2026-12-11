@@ -7,14 +7,14 @@ public import Mathlib.Tactic.Ring
 
 /-!
 
-# A sorted spectrum accepted by the question-card blocks and rejected by H₂
+# A sorted spectrum accepted by the statement's blocks and rejected by H₂
 
 The spectrum below is sorted, nonnegative and normalized. Its squared norm is
 strictly larger than `1/8`. `hildebrandFirst` and `cardSecond` have nonnegative
 principal minors, while `hildebrandSecond` takes the value `-860/100001` on
 `(-5,-2,-1)`.
 
-Thus the conjunction “both question-card blocks are positive semidefinite”
+Thus the conjunction “both blocks of the statement are positive semidefinite”
 accepts a spectrum that equation (5) of Hildebrand rejects. The spectrum is not
 an absolute-PPT point, and it is not a separability witness.
 -/

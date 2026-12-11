@@ -5,7 +5,7 @@ import Qatlib.Concepts.MixedFidelity.FidelityMetric.ClassicalCopies
 
 
 /-!
-# N-copy classical layer for two-stream fidelity testing (S4-OPEN-F10)
+# N-copy classical layer for two-stream fidelity testing
 
 This module realizes the **distribution-level product model** for N copies (research
 draft §5.1, route 1): an N-copy nonadaptive classical protocol is modeled at the
