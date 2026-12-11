@@ -51,4 +51,4 @@ lake build           # 构建库与全部严格消费者（含公理审计）
 
 ## 维护方式
 
-本仓是按主线冻结的快照，来源提交与逐处改动记录在 `NOTICE`。QEC 的 `QecReproduction.*` 声明命名空间予以保留；公开库的 `Qatlib.Concepts.RealMeasurement.*` 不是同名副本，未据此删除任何 QEC 声明。四个 Pandya 兼容模块及其严格消费者、两个 RelativeEntropy 模块和一个 NPT 消费者改用公开 Qatlib 接口。后续研究增量与公开库回填应分别核对实际 FQN 和严格消费者，而不是按短名近似去重。2026-12-10 的增量来自同一研究仓的第二个快照，范围与改动见 `NOTICE`。
+本仓最初是从 QuantumAtlas 开放问题研究仓按主线抽出的公开快照，来源提交与逐处改动记录在 `NOTICE`。原研究仓已移除本仓所含单元的 Lean 源码与严格消费者，它们此后在本仓维护：改动向本仓提 PR，由本仓的 GitHub Actions 判定；问题卡与研究稿留在原研究仓，不进本仓。QEC 的 `QecReproduction.*` 声明命名空间予以保留；公开库的 `Qatlib.Concepts.RealMeasurement.*` 不是同名副本，未据此删除任何 QEC 声明。四个 Pandya 兼容模块及其严格消费者、两个 RelativeEntropy 模块和一个 NPT 消费者改用公开 Qatlib 接口。后续研究增量与公开库回填应分别核对实际 FQN 和严格消费者，而不是按短名近似去重。2026-12-10 的增量来自同一研究仓的第二个快照，范围与改动见 `NOTICE`。
