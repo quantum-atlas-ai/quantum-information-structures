@@ -4,7 +4,7 @@ import Qatlib.Concepts.MixedFidelity.FidelityMetric.ClassicalStates
 
 
 /-!
-# Classical Fuchs–van de Graaf chain, tester gap and tightness (S4-OPEN-F10)
+# Classical Fuchs–van de Graaf chain, tester gap and tightness
 
 This module adds the **classical gap layer** to the fidelity-testing line: the
 Fuchs–van de Graaf inequality for distributions, proved by a purely classical

@@ -8,7 +8,7 @@ public import Mathlib.Tactic.Ring
 
 /-!
 
-# The question-card block inherits positive-semidefiniteness from `H₂`
+# The statement's second block inherits positive-semidefiniteness from `H₂`
 
 On a nonincreasing nonnegative spectrum, nonnegative principal minors of
 `hildebrandSecond` imply the same for `cardSecond`, including the determinant.
@@ -301,7 +301,7 @@ theorem card_det_nonneg {lam : Fin 9 → ℚ}
     mul_nonneg hd hpsi
   linarith
 
-/-- Proper minors and the determinant pass from `H₂` to the question-card block. -/
+/-- Proper minors and the determinant pass from `H₂` to the statement's second block. -/
 theorem card_principal_of_second {lam : Fin 9 → ℚ}
     (hmono : ∀ i j : Fin 9, i ≤ j → lam j ≤ lam i) (hnn : ∀ i, 0 ≤ lam i)
     (h12 : 0 ≤ minor12 (hildebrandSecond lam))

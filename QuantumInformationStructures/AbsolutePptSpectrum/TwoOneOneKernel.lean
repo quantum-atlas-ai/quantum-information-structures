@@ -11,7 +11,7 @@ public import Mathlib.Tactic.Ring
 
 The sorted spectrum `(4,4,2⁶,1)/21` lies strictly outside the Gurvits–Barnum
 ball. Its squared norm is `19/147 = 1/8 + 5/1176`. On it the two Hildebrand
-blocks and the question-card second block agree. Their quadratic form is
+blocks and the statement's second block agree. Their quadratic form is
 `(2/21)((x - y - z)² + (y - z)²)`, so the matrix is positive semidefinite and
 its kernel is spanned by `(2,1,1)`. The vectors `(1,1,0)` and `(2,1,0)` are
 not kernel vectors.

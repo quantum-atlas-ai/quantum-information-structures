@@ -6,7 +6,7 @@ import Qatlib.Concepts.MixedFidelity.FidelityMetric.ClassicalStates
 
 
 /-!
-# Adaptive testers and the "adaptivity does not help" event-level theorem (S4-OPEN-F10)
+# Adaptive testers and the "adaptivity does not help" event-level theorem
 
 This module adds the **adaptive layer** to the fidelity-testing line (round 6):
 a faithful minimal model of a *two-stream adaptive* classical tester with

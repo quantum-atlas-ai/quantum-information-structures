@@ -90,3 +90,15 @@ Changes:
   names also occur in the corresponding public-library modules. They are kept
   as the source has them and are not deduplicated in this increment.
 - The two root aggregate files list the new modules.
+
+Cleanup of the first snapshot (2026-12-11):
+- Five module docstrings of FidelityTestingAdaptivity no longer carry an
+  internal research-tracking identifier.
+- Fifteen comments in AbsolutePptSpectrum and in
+  FidelityTestingAdaptivity/Coupled.lean say "the statement" where they used to
+  refer to an internal description of the question.
+- The strict consumer FoundationsPapersSemidirectModuleConsumers is renamed
+  QecFoundationNptCertificateConsumers. Its former name came from the source
+  repository and mentioned a research line that is not part of this
+  repository; the file and the aggregate import are otherwise unchanged.
+No proof was changed.
